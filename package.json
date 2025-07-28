@@ -1,7 +1,7 @@
 {
     "name": "@appchoose/adjust-react-native-sdk",
     "description": "Adjust React Native SDK",
-    "version": "5.4.3",
+    "version": "5.4.1",
     "main": "index.js",
     "author": "Adjust",
     "license": "MIT",
